@@ -148,7 +148,8 @@
     "2056": "hero-icons/2056.png",
     "2059": "hero-icons/2059.png",
     "2072": "hero-icons/2056.png",
-    "2192": "hero-icons/2003.png"
+    "2192": "hero-icons/2003.png",
+    "134": "hero-icons/134.png"
   },
   "skills": {
     "1:0": "skill-icons/11/011_0_Moon_Blessing.png",
@@ -785,6 +786,5 @@
     "3572": "item-icons/3572.png",
     "3573": "item-icons/3573.png",
     "3574": "item-icons/3574.png"
-  },
-  "134": "hero-icons/134.png"
+  }
 }
