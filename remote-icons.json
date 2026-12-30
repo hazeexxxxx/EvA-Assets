@@ -687,7 +687,11 @@
     "132:4": "skill-icons/1321/1321_4_Golden_Hour.png",
     "133:0": "skill-icons/1331/1331_0_Twin_Fans_Ukifune.png",
     "133:1": "skill-icons/1331/1331_1_Meisen-e.png",
-    "133:2": "skill-icons/1331/1331_2_Kaerazu.png"
+    "133:2": "skill-icons/1331/1331_2_Kaerazu.png",
+    "134:0": "skill-icons/1341/1341_0_Merry_Mark.png",
+    "134:1": "skill-icons/1341/1341_1_Timid_Courage.png",
+    "134:2": "skill-icons/1341/1341_2_Banner_Twirl.png",
+    "134:3": "skill-icons/1341/1341_3_Starlit_Parade.png"
   },
   "spells": {
     "20150": "spell-icons/20150_Execute.png",
